@@ -4,8 +4,6 @@ A [PopTracker](https://github.com/black-sliver/PopTracker) pack for the Final Fa
 Archipelago randomizer, with automatic map switching, item and check autotracking, and
 region logic ported from the apworld.
 
-![tracker](docs/screenshot.png)
-
 ## What it does
 
 - **Automatic map switching.** The pack follows the field the player is standing in. The AP
