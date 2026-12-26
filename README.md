@@ -130,26 +130,6 @@ Known gaps:
 - The `Shop Checks` and `Gold Saucer` options do not remove checks from the display on their
   own; the server's location list handles that when connected.
 
-## Repository layout
-
-```text
-ff7_ap_tracker/           the pack itself, this is what goes into PopTracker
-├── manifest.json
-├── items/                item definitions, settings switches
-├── locations/            checks with their access rules and card positions
-├── maps/                 card definitions
-├── layouts/              how items and cards are arranged
-├── images/               item art, card images
-└── scripts/
-    ├── init.lua
-    ├── logic.lua         access rules
-    └── autotracking/     ID mappings and the map switcher
-
-tools/
-├── locator/              the location indicator (optional)
-└── build/                generators that rebuild the pack from apworld data
-```
-
 ## Rebuilding from a new apworld
 
 If the apworld changes, drop the new `data/items.json`, `data/locations.json`,
